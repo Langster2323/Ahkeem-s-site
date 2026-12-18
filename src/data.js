@@ -8,7 +8,7 @@ import rag from './assets/rag.jpg';
 export const profile = {
   name: 'Ahkeem Lang',
   email: 'langahkeem@gmail.com',
-  location: 'Based in Asia · working remotely',
+  location: 'Based in Bangkok, Thailand · working remotely',
   github: 'https://github.com/Langster2323',
   linkedin: 'https://www.linkedin.com/in/ahkeem-lang-03667510b/',
 };
