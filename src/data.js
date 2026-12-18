@@ -25,24 +25,36 @@ export const currentWork = [
     company: 'Dorothy',
     href: 'https://douladorothy.com',
     linkLabel: 'douladorothy.com',
-    tagline: 'Practice platform for birth, postpartum & end-of-life doulas.',
+    tagline: 'Voice-first AI platform for birth, postpartum & end-of-life doulas.',
     points: [
-      'Voice-first AI, live with paying users: doulas record sessions hands-free and get automatic transcripts and AI summaries.',
+      'Used by 15 practicing doulas: they record sessions hands-free and get automatic transcripts and AI summaries.',
       'An AI coach built with RAG over doula-curated content, running on OpenAI and Anthropic Claude models.',
-      'The full mobile-first platform: client records, scheduling, invoicing and a community board on Next.js and Supabase.',
+      'The full mobile-first platform: client records, scheduling and invoicing on Next.js and Supabase.',
+      'Taken from user research to launch, with discovery done directly alongside doulas in the field.',
     ],
     tags: ['Next.js', 'Supabase', 'RAG', 'Speech-to-text', 'Claude', 'OpenAI'],
     featured: true,
   },
   {
+    role: 'Technical Lead (Contract)',
+    company: 'Corporate Housing Company',
+    tagline: 'AI-assisted notification system.',
+    points: [
+      'Embedded with the client as sole technical lead, designing and building an AI-assisted notification system inside their Microsoft 365, SharePoint, Power Automate, HubSpot and CodeOne environment, with AI on Microsoft Foundry.',
+      'Owning delivery end to end: requirements gathering, data audit, system integration and testing.',
+    ],
+    tags: ['Microsoft Foundry', 'Power Automate', 'SharePoint', 'Microsoft 365', 'HubSpot', 'CodeOne'],
+  },
+  {
     role: 'AI Engineer (Contract)',
     company: 'Real Estate Law Firm',
-    tagline: 'Legal document intelligence.',
+    tagline: 'Loan-document intelligence on Amazon Bedrock.',
     points: [
-      'An AI document-parsing product that reads construction and commercial real estate loan documents and CAMs for attorney review.',
-      "Extracts and classifies loan types, lenders and key terms, then fills in the firm's review documents, so nobody has to enter or look them up by hand.",
+      "Turning a manual attorney workflow into an AI system that parses construction and CRE loan documents and CAMs, extracts loan types, lenders and key terms with Claude, and fills in the firm's review documents.",
+      "Runs inside the client's AWS account so sensitive documents never leave it. Attorneys review AI-extracted data instead of raw document stacks.",
+      "Earned a follow-on engagement from the firm's IT partner within weeks of starting.",
     ],
-    tags: ['Document parsing', 'Structured extraction', 'LLMs'],
+    tags: ['Amazon Bedrock', 'Claude', 'AWS', 'Structured extraction'],
   },
 ];
 
@@ -52,28 +64,28 @@ export const experience = [
     role: 'Applied AI Engineer',
     company: 'Independent',
     summary:
-      'I build production AI products end to end for clients, covering architecture, infrastructure, deployment and support.',
+      'I embed with customers, learn how their work actually gets done, and ship AI systems into their environment end to end. Current engagements: sole technical lead for a corporate housing company, loan-document intelligence for a real estate law firm, and co-founding Dorothy.',
   },
   {
-    period: '2023 — 2025',
+    period: 'Sep 2023 — Nov 2025',
     role: 'Co-founder',
     company: 'Spike It LLC',
     summary:
-      'Took a volleyball community app from user interviews to a working MVP on Next.js and Supabase, then iterated with design partners.',
+      'Ran user interviews, scoped the MVP for a volleyball community app and shipped it on Next.js and Supabase, then iterated directly from customer feedback.',
   },
   {
-    period: '2022 — 2024',
-    role: 'Frontend Team Lead, Acquisition',
+    period: 'Oct 2022 — Dec 2024',
+    role: 'Senior Frontend Engineer (Frontend Lead, Acquisition)',
     company: 'inKind',
     summary:
-      'Built acquisition UI that brought in $9M in 3 months and helped the platform grow to 2M+ users. Architected the UI platform and a shared design system (Storybook, Chromatic), and mentored the frontend team.',
+      'Built acquisition UI that brought in $9M in 3 months and helped the platform grow to 2M+ users. Partnered with leadership, product and design on roadmap priorities, architected a shared design system (Storybook, Chromatic), and mentored 8 frontend engineers across 4 product areas.',
   },
   {
-    period: '2017 — 2022',
+    period: 'Nov 2017 — Sep 2022',
     role: 'Frontend & Full-Stack Engineer',
-    company: 'Earlier roles',
+    company: 'Client & product roles',
     summary:
-      'Led UI architecture, component libraries and performance work across healthcare, AR/VR, edtech, public sector and enterprise teams.',
+      'Delivered production apps across 7 organizations and 5 industries (healthcare, AR/VR and edtech, enterprise consulting, industrial engineering, public sector) with React, Next.js, Node.js, GraphQL and Ruby on Rails.',
     companies: ['Goodside Health', 'Enduvo', 'Accenture', 'Raba Kistner', 'City of Austin', 'AmChart', 'Eduphoria'],
   },
 ];

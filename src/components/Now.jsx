@@ -6,8 +6,8 @@ import { ArrowIcon } from './Icons';
 const Now = () => (
   <section className="section container" id="now">
     <SectionHeading eyebrow="01 — Now" title="What I'm building">
-      I'm building production AI end to end, from architecture and infrastructure to
-      deployment and support.
+      I embed with customers and ship AI systems into their environment end to end, from
+      discovery and architecture to deployment and support.
     </SectionHeading>
 
     <div className="now-grid">
