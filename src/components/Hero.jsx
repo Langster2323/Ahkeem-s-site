@@ -14,7 +14,7 @@ const Hero = () => (
       <h1 className="hero__title">
         Ahkeem Lang
         <span className="hero__title-sub">
-          builds <em>AI products</em> people actually use.
+          <em>Forward Deployed</em> Engineer
         </span>
       </h1>
 
